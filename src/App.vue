@@ -57,7 +57,7 @@ import guitarImg from './assets/guitar1.jpg'
   justify-content: space-between;
   padding: 8px 40px;
   font-size: 13px;
-  background: #f5f5f5;
+  background: #00729b;
 }
 
 
